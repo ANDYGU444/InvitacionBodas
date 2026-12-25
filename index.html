@@ -101,6 +101,8 @@ section>*:not(.rama){position:relative;z-index:2}
 .itinerario li::before{content:"";position:absolute;left:104px;top:50%;margin-top:-4px;width:9px;height:9px;border-radius:50%;background:var(--tinta)}
 .icono{width:52px;height:52px;fill:none;stroke:var(--tinta);stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;justify-self:center}
 .itinerario li:first-child .icono{width:62px;height:62px}
+.itinerario small{display:block;font-size:.84rem;line-height:1.45;font-style:italic;color:#50543f;margin-top:3px}
+.itinerario div{line-height:1.45;padding:12px 0}
 .itinerario b{display:block;font:400 1rem/1.4 var(--titulo);letter-spacing:.08em}
 
 /* DETALLES */
@@ -180,14 +182,14 @@ footer .logo img{width:150px;display:block;margin-top:2px}
 
   <section class="lugar">
     <h3>Ceremonia</h3>
-    <p class="hora">Hora por definir</p>
+    <p class="hora">2:00 p. m. a 3:00 p. m.</p>
     <strong>Salón del Reino de los Testigos de Jehová</strong>
     <p>Cariari, Pococí, Limón</p>
     <a class="btn" data-enlace="ceremonia" href="#">Ver ubicación<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15l-1.760-1.760a2 2 0 0 0-2.830 2.820l3.600 3.600C7.500 21.140 9.200 22 12 22h2a8 8 0 0 0 8-8v-3a2 2 0 1 0-4 0v-1a2 2 0 0 0-4 0V9a2 2 0 0 0-4 0V4a2 2 0 0 0-4 0z"/></svg></a>
     <p class="nota" role="status"></p>
     <div class="corazon ancho" aria-hidden="true">&#9829;</div>
     <h3>Recepción</h3>
-    <p class="hora">Hora por definir</p>
+    <p class="hora">3:45 p. m.</p>
     <strong>Salón de Eventos Luna Azul</strong>
     <p>Cruce de Jordán, La Rita<br>Pococí, Limón</p>
     <a class="btn" data-enlace="recepcion" href="#">Ver ubicación<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15l-1.760-1.760a2 2 0 0 0-2.830 2.820l3.600 3.600C7.500 21.140 9.200 22 12 22h2a8 8 0 0 0 8-8v-3a2 2 0 1 0-4 0v-1a2 2 0 0 0-4 0V9a2 2 0 0 0-4 0V4a2 2 0 0 0-4 0z"/></svg></a>
@@ -197,12 +199,15 @@ footer .logo img{width:150px;display:block;margin-top:2px}
   <h2>Itinerario</h2>
   <section class="itinerario">
     <ol>
-      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M2 20 24 8l22 12v3L24 11 2 23zM6 21v20M42 21v20M22 14.500h4v3.500h-4zM20 21.500h8v7h-8zM9 25h7M10 27.500h5M31 27h8v8.500h-8zM35 27v8.500M31 31.200h8M13 32h4.500v3.500H13zM2 41h44M24 41v-6M24 37c-1-3-3-4-5-4M24 37c1-3 3-4 5-4M24 36c-.500-2-.500-3 0-5M20 41c1-1.500 7-1.500 8 0M8 41c.700-1.300 4-1.300 5 0M35 41c.700-1.300 4-1.300 5 0"/></svg><div><b>0:00 p. m.</b>Ceremonia</div></li>
-      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 9h32L24 27zM24 27v16M15 44h18M13 14.500h22M27 18l9-14"/><circle cx="36" cy="8" r="4"/></svg><div><b>0:00 p. m.</b>Cóctel de bienvenida</div></li>
-      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="10" r="5.500"/><circle cx="14.500" cy="15" r="5.500"/><circle cx="33.500" cy="15" r="5.500"/><circle cx="24" cy="20" r="5.500"/><path d="M24 8.500a1.700 1.700 0 1 0 1.500 2M14.500 13.500a1.700 1.700 0 1 0 1.500 2M33.500 13.500a1.700 1.700 0 1 0 1.500 2M24 18.500a1.700 1.700 0 1 0 1.500 2M13 20.500l8.500 12.500M35 20.500 26.500 33M24 25.500V33M20 33h8v4h-8zM21 37l-3 8M27 37l3 8M24 37v8"/></svg><div><b>0:00 p. m.</b>Entrada de los novios</div></li>
-      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="25" cy="24" r="12"/><circle cx="25" cy="24" r="7.500"/><path d="M3 9v8a3 3 0 0 0 6 0V9M6 9v31M42 40V9c3 3 4 9 3 17h-3"/></svg><div><b>0:00 p. m.</b>Cena</div></li>
-      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2v7M21 9h6"/><circle cx="24" cy="26" r="17"/><path d="M7 26h34M9.500 17.500h29M9.500 34.500h29M24 9v34"/><ellipse cx="24" cy="26" rx="8.500" ry="17"/></svg><div><b>0:00 p. m.</b>Fiesta</div></li>
-      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 45S9 29 9 18a15 15 0 0 1 30 0c0 11-15 27-15 27z"/><circle cx="24" cy="18" r="5.500"/></svg><div><b>0:00 a. m.</b>Despedida</div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M2 20 24 8l22 12v3L24 11 2 23zM6 21v20M42 21v20M22 14.500h4v3.500h-4zM20 21.500h8v7h-8zM9 25h7M10 27.500h5M31 27h8v8.500h-8zM35 27v8.500M31 31.200h8M13 32h4.500v3.500H13zM2 41h44M24 41v-6M24 37c-1-3-3-4-5-4M24 37c1-3 3-4 5-4M24 36c-.500-2-.500-3 0-5M20 41c1-1.500 7-1.500 8 0M8 41c.700-1.300 4-1.300 5 0M35 41c.700-1.300 4-1.300 5 0"/></svg><div><b>2:00 p. m.</b>Ceremonia y discurso de bodas</div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="10" r="5.500"/><circle cx="14.500" cy="15" r="5.500"/><circle cx="33.500" cy="15" r="5.500"/><circle cx="24" cy="20" r="5.500"/><path d="M24 8.500a1.700 1.700 0 1 0 1.500 2M14.500 13.500a1.700 1.700 0 1 0 1.500 2M33.500 13.500a1.700 1.700 0 1 0 1.500 2M24 18.500a1.700 1.700 0 1 0 1.500 2M13 20.500l8.500 12.500M35 20.500 26.500 33M24 25.500V33M20 33h8v4h-8zM21 37l-3 8M27 37l3 8M24 37v8"/></svg><div><b>3:45 p. m.</b>Bienvenida al nuevo matrimonio</div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 15h9l3.500-5h13l3.500 5h9v24H5zM5 21h10M33 21h10M9 12h4"/><circle cx="24" cy="26" r="9"/><circle cx="24" cy="26" r="5"/></svg><div><b>4:00 p. m.</b>Fotografías del nuevo matrimonio<small>Seguidamente, café</small></div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="8" r="4"/><circle cx="29.500" cy="10" r="3.600"/><path d="M14 14.500c-2 5-2 9-1 14l-1 16M13 28.500h7M20 29l1 15M14 14.500c2-1.500 6-1.500 7.500.500l6 6.500M27 15.500c3-1 5.500 0 6 2.500l-.500 7c1 7 4 12 8 17-6 2.500-14 2.500-19 0 3-5 5-10 5.500-17zM33 17l5-5 4-6M21 15l9 2"/></svg><div><b>5:00 p. m.</b>Baile del nuevo matrimonio (vals)</div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="14" r="5"/><circle cx="10.500" cy="19" r="4"/><circle cx="37.500" cy="19" r="4"/><path d="M14 41V30c0-5 4-8 10-8s10 3 10 8v11zM14 41H3.500V32c0-4 3-6 7-6 1.500 0 3 .300 4 1M34 41h10.500V32c0-4-3-6-7-6-1.500 0-3 .300-4 1"/></svg><div><b>5:15 p. m.</b>Fotografía con invitados<small>El maestro de ceremonias pasará a los invitados por mesa</small></div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 9h32L24 27zM24 27v16M15 44h18M13 14.500h22M27 18l9-14"/><circle cx="36" cy="8" r="4"/></svg><div><b>6:00 p. m.</b>Aperitivo</div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="25" cy="24" r="12"/><circle cx="25" cy="24" r="7.500"/><path d="M3 9v8a3 3 0 0 0 6 0V9M6 9v31M42 40V9c3 3 4 9 3 17h-3"/></svg><div><b>7:00 p. m.</b>Cena</div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2v7M21 9h6"/><circle cx="24" cy="26" r="17"/><path d="M7 26h34M9.500 17.500h29M9.500 34.500h29M24 9v34"/><ellipse cx="24" cy="26" rx="8.500" ry="17"/></svg><div><b>7:30 p. m.</b>Música bailable</div></li>
+      <li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M31 6a18.500 18.500 0 1 0 12 25A15.500 15.500 0 0 1 31 6zM39 9v7M35.500 12.500h7M33 20v4M31 22h4"/></svg><div><b>10:00 p. m.</b>Finalización</div></li>
     </ol>
   </section>
 
@@ -252,7 +257,7 @@ function whatsapp(numero, nombre){
   return "https://wa.me/" + numero + "?text=" + encodeURIComponent("¡Hola, " + nombre + "! Confirmo mi asistencia a su boda del 27 de febrero. Mi nombre es: ");
 }
 var FECHA = "2027-02-27";                // día de la boda
-var HORA = "";                          // hora de la ceremonia en 24 h, ej. "15:00". Activa horas y minutos
+var HORA = "14:00";                     // hora de la ceremonia en 24 h, ej. "15:00". Activa horas y minutos
 var ENLACES = {
   ceremonia: "https://maps.app.goo.gl/PY9Ag9tF6ZhQZKvK7",                        // enlace de Google Maps de la ceremonia
   recepcion: "https://maps.app.goo.gl/ybnXjX2WqMUxLVtr7",                        // enlace de Google Maps del salón
